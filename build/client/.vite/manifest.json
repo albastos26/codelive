@@ -1,0 +1,103 @@
+{
+  "_PolymorphicComponent-BJdu-8mz.js": {
+    "file": "assets/PolymorphicComponent-BJdu-8mz.js",
+    "name": "PolymorphicComponent",
+    "imports": [
+      "_chunk-LFPYN7LY-BfctsADl.js"
+    ]
+  },
+  "_chunk-LFPYN7LY-BfctsADl.js": {
+    "file": "assets/chunk-LFPYN7LY-BfctsADl.js",
+    "name": "chunk-LFPYN7LY"
+  },
+  "_index-B_KSEmfv.js": {
+    "file": "assets/index-B_KSEmfv.js",
+    "name": "index",
+    "imports": [
+      "_chunk-LFPYN7LY-BfctsADl.js",
+      "_index-DW88nIlB.js"
+    ]
+  },
+  "_index-DW88nIlB.js": {
+    "file": "assets/index-DW88nIlB.js",
+    "name": "index",
+    "imports": [
+      "_chunk-LFPYN7LY-BfctsADl.js"
+    ]
+  },
+  "_layout-FRl3x60Q.js": {
+    "file": "assets/layout-FRl3x60Q.js",
+    "name": "layout",
+    "imports": [
+      "_chunk-LFPYN7LY-BfctsADl.js"
+    ]
+  },
+  "_react-pKrBTCvi.js": {
+    "file": "assets/react-pKrBTCvi.js",
+    "name": "react",
+    "imports": [
+      "_chunk-LFPYN7LY-BfctsADl.js"
+    ]
+  },
+  "node_modules/@react-router/dev/dist/config/defaults/entry.client.tsx": {
+    "file": "assets/entry.client-DHoK2Hl6.js",
+    "name": "entry.client",
+    "src": "node_modules/@react-router/dev/dist/config/defaults/entry.client.tsx",
+    "isEntry": true,
+    "imports": [
+      "_chunk-LFPYN7LY-BfctsADl.js",
+      "_index-DW88nIlB.js"
+    ]
+  },
+  "src/app/__create/not-found.tsx?__react-router-build-client-route": {
+    "file": "assets/not-found-BHpbc0Zb.js",
+    "name": "not-found",
+    "src": "src/app/__create/not-found.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_PolymorphicComponent-BJdu-8mz.js",
+      "_chunk-LFPYN7LY-BfctsADl.js"
+    ]
+  },
+  "src/app/__create/social-dev-shim/page.jsx?__react-router-build-client-route": {
+    "file": "assets/page-BQkLBbmk.js",
+    "name": "page",
+    "src": "src/app/__create/social-dev-shim/page.jsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_PolymorphicComponent-BJdu-8mz.js",
+      "_chunk-LFPYN7LY-BfctsADl.js",
+      "_layout-FRl3x60Q.js",
+      "_react-pKrBTCvi.js"
+    ]
+  },
+  "src/app/page.jsx?__react-router-build-client-route": {
+    "file": "assets/page-BTpnLOuh.js",
+    "name": "page",
+    "src": "src/app/page.jsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_PolymorphicComponent-BJdu-8mz.js",
+      "_chunk-LFPYN7LY-BfctsADl.js",
+      "_layout-FRl3x60Q.js",
+      "_index-B_KSEmfv.js",
+      "_index-DW88nIlB.js"
+    ]
+  },
+  "src/app/root.tsx?__react-router-build-client-route": {
+    "file": "assets/root-DrqkLJXO.js",
+    "name": "root",
+    "src": "src/app/root.tsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_PolymorphicComponent-BJdu-8mz.js",
+      "_chunk-LFPYN7LY-BfctsADl.js",
+      "_react-pKrBTCvi.js",
+      "_index-B_KSEmfv.js",
+      "_index-DW88nIlB.js"
+    ],
+    "css": [
+      "assets/root-kO16loNG.css"
+    ]
+  }
+}
